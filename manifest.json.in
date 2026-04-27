@@ -1,7 +1,7 @@
 {
     "name": "youtodo.christianpauly",
     "description": "Minimalistic Todo app for Ubuntu Touch",
-    "architecture": "@CLICK_ARCH@",
+    "architecture": "$ENV{CLICK_ARCH}",
     "title": "YouTodo",
     "hooks": {
         "youtodo": {
@@ -9,7 +9,7 @@
             "desktop":  "youtodo.desktop"
         }
     },
-    "version": "1.0.4",
+    "version": "2.0.0-beta",
     "maintainer": "Christian Pauly <christian-pauly@posteo.de>",
-    "framework" : "ubuntu-sdk-16.04"
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
 }

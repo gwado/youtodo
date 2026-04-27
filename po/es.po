@@ -57,5 +57,5 @@ msgid "Add task"
 msgstr "Añadir tarea"
 
 #: ../qml/pages/ListPage.qml:59
-msgid "Swipe up from the bottom to enter some tasks..."
+msgid "To add a task, use the + button in the header"
 msgstr "Arrastrar desde abajo para añadir tareas..."
