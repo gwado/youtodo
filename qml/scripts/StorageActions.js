@@ -6,15 +6,19 @@ var db = Database.LocalStorage.openDatabaseSync("YouTodoTasks", "", "YouTodo Tas
 
 function migrate() {
     if (db.version === "1.0") {
-        db.changeVersion("1.0", "2.0", function(tx) {
-            tx.executeSql('CREATE TABLE Tasks_new (id INTEGER PRIMARY KEY AUTOINCREMENT, description TEXT NOT NULL, done BOOL NOT NULL DEFAULT 0)')
+        db.changeVersion("1.0", "3.0", function(tx) {
+            tx.executeSql('CREATE TABLE Tasks_new (id INTEGER PRIMARY KEY AUTOINCREMENT, description TEXT NOT NULL, done BOOL NOT NULL DEFAULT 0, starred BOOL NOT NULL DEFAULT 0)')
             tx.executeSql('INSERT INTO Tasks_new (description, done) SELECT description, done FROM Tasks')
             tx.executeSql('DROP TABLE Tasks')
             tx.executeSql('ALTER TABLE Tasks_new RENAME TO Tasks')
         })
     } else if (db.version === "") {
-        db.changeVersion("", "2.0", function(tx) {
-            tx.executeSql('CREATE TABLE Tasks (id INTEGER PRIMARY KEY AUTOINCREMENT, description TEXT NOT NULL, done BOOL NOT NULL DEFAULT 0)')
+        db.changeVersion("", "3.0", function(tx) {
+            tx.executeSql('CREATE TABLE Tasks (id INTEGER PRIMARY KEY AUTOINCREMENT, description TEXT NOT NULL, done BOOL NOT NULL DEFAULT 0, starred BOOL NOT NULL DEFAULT 0)')
+        })
+    } else if (db.version === "2.0") {
+        db.changeVersion("2.0", "3.0", function(tx) {
+            tx.executeSql('ALTER TABLE Tasks ADD COLUMN starred BOOL NOT NULL DEFAULT 0')
         })
     }
 }

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: youtodo.christianpauly\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-27 12:13+0000\n"
+"POT-Creation-Date: 2026-07-13 07:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,28 +17,28 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../qml/components/TaskDelegate.qml:60
+#: ../qml/components/TaskDelegate.qml:72
 msgid "Delete task?"
 msgstr ""
 
-#: ../qml/components/TaskDelegate.qml:62 ../qml/pages/ListPage.qml:118
+#: ../qml/components/TaskDelegate.qml:74 ../qml/pages/ListPage.qml:118
 msgid "Delete"
 msgstr ""
 
-#: ../qml/components/TaskDelegate.qml:70 ../qml/components/TaskDelegate.qml:118
+#: ../qml/components/TaskDelegate.qml:82 ../qml/components/TaskDelegate.qml:130
 #: ../qml/pages/ListPage.qml:105 ../qml/pages/ListPage.qml:126
 msgid "Cancel"
 msgstr ""
 
-#: ../qml/components/TaskDelegate.qml:80
+#: ../qml/components/TaskDelegate.qml:92
 msgid "Edit task"
 msgstr ""
 
-#: ../qml/components/TaskDelegate.qml:106 ../qml/pages/ListPage.qml:93
+#: ../qml/components/TaskDelegate.qml:118 ../qml/pages/ListPage.qml:93
 msgid "This task already exists."
 msgstr ""
 
-#: ../qml/components/TaskDelegate.qml:112
+#: ../qml/components/TaskDelegate.qml:124
 msgid "Save"
 msgstr ""
 
@@ -50,7 +50,7 @@ msgstr ""
 msgid ""
 "YouTodo lets you create and manage your to-do lists.\n"
 "Add tasks, mark them as done, and delete them once completed.\n"
-"Navigate with swipes or simple taps."
+"Swipe on a task for more options."
 msgstr ""
 
 #: ../qml/pages/InfoPage.qml:58

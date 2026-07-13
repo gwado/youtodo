@@ -33,6 +33,14 @@ ListItem {
                 checked = Qt.binding(function() { return done })
             }
         }
+        Icon {
+            SlotsLayout.position: SlotsLayout.Trailing
+            width: units.gu(2)
+            height: units.gu(2)
+            name: "starred"
+            visible: starred
+            color: UbuntuColors.orange
+        }
     }
 
     leadingActions: ListItemActions {
@@ -46,6 +54,10 @@ ListItem {
 
     trailingActions: ListItemActions {
         actions: [
+            Action {
+                iconName: starred ? "starred" : "non-starred"
+                onTriggered: taskModel.star(task._taskId)
+            },
             Action {
                 iconName: "edit"
                 onTriggered: task._openEdit()

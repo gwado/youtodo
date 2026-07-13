@@ -1,62 +1,100 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
+# Russian translation for youtodo.christianpauly
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the youtodo.christianpauly package.
 # Christian Pauly <christian-pauly@posteo.de> 2018.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: youtodo.christianpauly\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-11 14:49+0000\n"
-"PO-Revision-Date: 2018-05-11 14:49+0000\n"
+"POT-Creation-Date: 2026-07-13 07:07+0000\n"
+"PO-Revision-Date: 2026-07-13 00:00+0000\n"
 "Last-Translator: Christian Pauly <christian-pauly@posteo.de>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language-Team: Russian\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../qml/pages/List.qml:41 youtodo.desktop.in.h:1
-msgid "YouTodo"
-msgstr "YouTodo"
+#: ../qml/components/TaskDelegate.qml:72
+msgid "Delete task?"
+msgstr "Удалить задачу?"
 
-#: ../qml/pages/List.qml:47 ../qml/pages/Info.qml:9
+#: ../qml/components/TaskDelegate.qml:74 ../qml/pages/ListPage.qml:118
+msgid "Delete"
+msgstr "Удалить"
+
+#: ../qml/components/TaskDelegate.qml:82 ../qml/components/TaskDelegate.qml:130
+#: ../qml/pages/ListPage.qml:105 ../qml/pages/ListPage.qml:126
+msgid "Cancel"
+msgstr "Отмена"
+
+#: ../qml/components/TaskDelegate.qml:92
+msgid "Edit task"
+msgstr "Изменить задачу"
+
+#: ../qml/components/TaskDelegate.qml:118 ../qml/pages/ListPage.qml:93
+msgid "This task already exists."
+msgstr "Эта задача уже существует."
+
+#: ../qml/components/TaskDelegate.qml:124
+msgid "Save"
+msgstr "Сохранить"
+
+#: ../qml/pages/InfoPage.qml:10 ../qml/pages/ListPage.qml:17
 msgid "Info"
 msgstr "Информация"
 
-#: ../qml/pages/List.qml:54
-msgid "Clear"
-msgstr "Очистить"
+#: ../qml/pages/InfoPage.qml:33
+msgid ""
+"YouTodo lets you create and manage your to-do lists.\n"
+"Add tasks, mark them as done, and delete them once completed.\n"
+"Swipe on a task for more options."
+msgstr ""
+"YouTodo позволяет создавать списки задач и управлять ими.\n"
+"Добавляйте задачи, отмечайте их как выполненные и удаляйте по завершении.\n"
+"Проведите пальцем по задаче для дополнительных действий."
 
-#: ../qml/pages/List.qml:66
-msgid "Add task"
-msgstr "Добавить задачу"
-
-#: ../qml/pages/List.qml:93
-msgid "Swipe from the bottom to enter some tasks ..."
-msgstr "Проведите пальцем вверх, чтобы добавить задачу ..."
-
-#: ../qml/pages/Info.qml:31
+#: ../qml/pages/InfoPage.qml:58
 msgid "Buy me a coffee"
 msgstr "Купите мне чашечку кофе"
 
-#: ../qml/pages/Info.qml:40
+#: ../qml/pages/InfoPage.qml:67
 msgid "YouTodo by Christian Pauly"
 msgstr "YouTodo от Christian Pauly"
 
-#: ../qml/pages/Info.qml:40
+#: ../qml/pages/InfoPage.qml:67
 msgid "Email: "
-msgstr ""
+msgstr "Эл. почта: "
 
-#: ../qml/pages/AddTask.qml:13
-msgid "Add Task"
+#: ../qml/pages/ListPage.qml:13 youtodo.desktop.in.h:1
+msgid "YouTodo"
+msgstr "YouTodo"
+
+#: ../qml/pages/ListPage.qml:22
+msgid "Clear done"
+msgstr "Очистить выполненные"
+
+#: ../qml/pages/ListPage.qml:28 ../qml/pages/ListPage.qml:70
+msgid "Add task"
 msgstr "Добавить задачу"
 
-#: ../qml/pages/AddTask.qml:53
+#: ../qml/pages/ListPage.qml:55
+msgid "To add a task, use the + button in the header"
+msgstr "Чтобы добавить задачу, нажмите кнопку + в заголовке"
+
+#: ../qml/pages/ListPage.qml:86
 msgid "What to do?"
 msgstr "Что сделать?"
 
-#: ../qml/pages/AddTask.qml:74
-msgid "Task already exists!"
-msgstr "Задача уже существует!"
+#: ../qml/pages/ListPage.qml:99
+msgid "Add"
+msgstr "Добавить"
+
+#: ../qml/pages/ListPage.qml:115
+msgid "Clear selected tasks?"
+msgstr "Очистить выполненные задачи?"
+
+#: ../qml/pages/ListPage.qml:116
+msgid "All completed tasks will be permanently deleted."
+msgstr "Все выполненные задачи будут удалены без возможности восстановления."

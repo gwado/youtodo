@@ -9,10 +9,16 @@ ListModel {
 
     function _init() {
         StorageActions.migrate()
-        StorageActions.transaction('SELECT id, description, done FROM Tasks', _updateList,
-            function(e) { console.error("TaskModel: failed to load tasks:", e) })
+        _reload()
     }
 
+    function _reload() {
+        StorageActions.transaction(
+            'SELECT id, description, done, starred FROM Tasks ORDER BY starred DESC, id ASC',
+            _updateList,
+            function(e) { console.error("TaskModel: failed to load tasks:", e) }
+        )
+    }
 
     function _updateList(rs) {
         model.clear()
@@ -23,7 +29,8 @@ ListModel {
             model.append({
                 "taskId": parseInt(row.id),
                 "description": row.description,
-                "done": isDone
+                "done": isDone,
+                "starred": row.starred ? true : false
             })
             if (isDone) completed++
         }
@@ -41,10 +48,10 @@ ListModel {
 
     function add(description) {
         StorageActions.transaction(
-            'INSERT INTO Tasks (description, done) VALUES (?, 0)',
+            'INSERT INTO Tasks (description, done, starred) VALUES (?, 0, 0)',
             [description],
             function(rs) {
-                model.append({ "taskId": parseInt(rs.insertId), "description": description, "done": false })
+                model.append({ "taskId": parseInt(rs.insertId), "description": description, "done": false, "starred": false })
             },
             function(e) { console.error("TaskModel: failed to insert task:", description, e) }
         )
@@ -58,6 +65,15 @@ ListModel {
         StorageActions.transaction('UPDATE Tasks SET done = ? WHERE id = ?', [newDone ? 1 : 0, taskId])
         model.set(index, { "done": newDone })
         completedCount += newDone ? 1 : -1
+    }
+
+
+    function star(taskId) {
+        var index = _getIndexByTaskId(taskId)
+        if (index === -1) return
+        var newStarred = !model.get(index).starred
+        StorageActions.transaction('UPDATE Tasks SET starred = ? WHERE id = ?', [newStarred ? 1 : 0, taskId])
+        _reload()
     }
 
 
