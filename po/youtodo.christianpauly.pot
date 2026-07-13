@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: youtodo.christianpauly\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-02-03 12:04+0000\n"
+"POT-Creation-Date: 2026-07-13 07:12+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,46 +17,82 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../qml/pages/InfoPage.qml:11 ../qml/pages/ListPage.qml:21
+#: ../qml/components/TaskDelegate.qml:72
+msgid "Delete task?"
+msgstr ""
+
+#: ../qml/components/TaskDelegate.qml:74 ../qml/pages/ListPage.qml:118
+msgid "Delete"
+msgstr ""
+
+#: ../qml/components/TaskDelegate.qml:82 ../qml/components/TaskDelegate.qml:130
+#: ../qml/pages/ListPage.qml:105 ../qml/pages/ListPage.qml:126
+msgid "Cancel"
+msgstr ""
+
+#: ../qml/components/TaskDelegate.qml:92
+msgid "Edit task"
+msgstr ""
+
+#: ../qml/components/TaskDelegate.qml:118 ../qml/pages/ListPage.qml:93
+msgid "This task already exists."
+msgstr ""
+
+#: ../qml/components/TaskDelegate.qml:124
+msgid "Save"
+msgstr ""
+
+#: ../qml/pages/InfoPage.qml:10 ../qml/pages/ListPage.qml:17
 msgid "Info"
 msgstr ""
 
 #: ../qml/pages/InfoPage.qml:33
+msgid ""
+"YouTodo lets you create and manage your to-do lists.\n"
+"Add tasks, mark them as done, and delete them once completed.\n"
+"Swipe on a task for more options."
+msgstr ""
+
+#: ../qml/pages/InfoPage.qml:58
 msgid "Buy me a coffee"
 msgstr ""
 
-#: ../qml/pages/InfoPage.qml:42
+#: ../qml/pages/InfoPage.qml:67
 msgid "YouTodo by Christian Pauly"
 msgstr ""
 
-#: ../qml/pages/InfoPage.qml:42
+#: ../qml/pages/InfoPage.qml:67
 msgid "Email: "
 msgstr ""
 
-#: ../qml/pages/AddTaskPage.qml:14
-msgid "Add Task"
-msgstr ""
-
-#: ../qml/pages/AddTaskPage.qml:29
-msgid "What to do?"
-msgstr ""
-
-#: ../qml/pages/AddTaskPage.qml:51
-msgid "Task already exists!"
-msgstr ""
-
-#: ../qml/pages/ListPage.qml:17 youtodo.desktop.in.h:1
+#: ../qml/pages/ListPage.qml:13 youtodo.desktop.in.h:1
 msgid "YouTodo"
 msgstr ""
 
-#: ../qml/pages/ListPage.qml:26
-msgid "Clear"
+#: ../qml/pages/ListPage.qml:22
+msgid "Clear done"
 msgstr ""
 
-#: ../qml/pages/ListPage.qml:31
+#: ../qml/pages/ListPage.qml:28 ../qml/pages/ListPage.qml:70
 msgid "Add task"
 msgstr ""
 
-#: ../qml/pages/ListPage.qml:59
-msgid "Swipe up from the bottom to enter some tasks..."
+#: ../qml/pages/ListPage.qml:55
+msgid "To add a task, use the + button in the header"
+msgstr ""
+
+#: ../qml/pages/ListPage.qml:86
+msgid "What to do?"
+msgstr ""
+
+#: ../qml/pages/ListPage.qml:99
+msgid "Add"
+msgstr ""
+
+#: ../qml/pages/ListPage.qml:115
+msgid "Clear selected tasks?"
+msgstr ""
+
+#: ../qml/pages/ListPage.qml:116
+msgid "All completed tasks will be permanently deleted."
 msgstr ""
